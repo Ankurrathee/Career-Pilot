@@ -1,0 +1,149 @@
+{
+  "uploaded_resume_file": {
+    "value": "UploadedFile(file_id='bcdd2e8a-5651-4aa2-8479-79e9993f697a', name='MY RESUME (SHIVAM).pdf', type='application/pdf', size=275570, _file_urls=file_id: \"bcdd2e8a-5651-4aa2-8479-79e9993f697a\"\nupload_url: \"/_stcore/upload_file/788e0f61-18c4-4a69-8d49-9d33f144d23e/bcdd2e8a-5651-4aa2-8479-79e9993f697a\"\ndelete_url: \"/_stcore/upload_file/788e0f61-18c4-4a69-8d49-9d33f144d23e/bcdd2e8a-5651-4aa2-8479-79e9993f697a\"\n)",
+    "timestamp": "2025-08-20T16:14:31.634829",
+    "expires": "2025-08-21T16:14:31.634838"
+  },
+  "resume_filename": {
+    "value": "MY RESUME (SHIVAM).pdf",
+    "timestamp": "2025-08-20T16:14:31.635492",
+    "expires": "2025-08-21T16:14:31.635496"
+  },
+  "extracted_resume_text": {
+    "value": "Shivam Singh  \nhttps://github.com/WRMECH   | https://www.linkedin.com/in/shivam -singh -013142302/  |shivampaytm19@gmail.com    \nContact no. - 9993327729  \nEducation   \nUPES  Dehradun,  India   Aug 2022  - Aug 2026 \nBachelors  of Technology  in CSE \u2013  AI&ML  CGPA:  7.12 /10.0  \nJawahar Lal Nehru School \u2013 Bhopal , India .                                                                                              March  2020  \u2013 March 2021  \nCBSE  Higher  Secondary  Certificate  Percentage:  85/100.0  \nJawahar Lal Nehru School \u2013 Bhopal , India . March  2018 - March  2019 \nCBSE  Secondary  School  Certificate  Percentage \u2013 87/100.0  \nInternship  \nSOCIAL INTERNSHIP                                                                                                                                    July 2022  \u2013 Jan 2023  \n                                                                                                                                                                                            Madhya Pradesh , India  \n\u2022 Went to a well known organization MGMD ( Mera gaon meri duniya ) a certified NGO where I learned to \ngrow social skill.  \n\u2022 Implemented  various  techniques to teach students and young youths in a very fruitful manner  \n\u2022 Also I get honored with a certificate of completion of internship -  \n(link ) - https://drive.google.com/file/d/1Loc50cATGSeDoMZWrj3MNzaugVW4HB7i/view?usp=drivesdk  \n \nStudent Management system   \n\u2022 Technologies  Used  \u2013 Python ,  MySQL  \n\u2022 An efficient and user -friendly Student Management System for schools and universities, ensuring seamless \ndata management (99% accuracy) and optimized performance (95% efficiency).  \n\u2022  \nSuper Market Billing Management System   \n\u2022 Technologies  Used  \u2013 HTML , CSS , MySQL , Java \n\u2022 A powerful billing management system for small supermarkets and general stores, providing profit -loss \nanalysis (98% accuracy) on a weekly, monthly, and yearly basis while efficiently managing inventory (95% \noptimization).  \n \nYield Prediction Using Machine Learning Methods  \n        . Technologies Used \u2013 HTML , CSS , JAVA , CLASSIFICATION , SQL  \n     . A robust application that gathers and analy se crop data, assesses crop conditions (98% accuracy), recommends \nsuitable medicines and solutions (95% effectiveness), and helps farmers find the shortest route (30% reduced travel \ntime) to the best -selling point . Implemented login and signup facility that reduces 20% user waiting time.  \n \nJarvis Voice Assistant   \n        Developed an AI voice assistant in Python with custom wake word detection and Text -to-Speech . \n        Integrated OpenAI API  for intelligent conversational responses and command fallback.  \n        Automated macOS desktop tasks, including app launching and web browsing.  \n        Enabled real -time information retrieval via external APIs (weather, news).  \n        Implemented experimental voice -controlled WhatsApp messaging for streamlined communication.  \n \nGithub link - https://github.com/WRMECH/Jarvis -voice -assistant -  \n \n \n3D calculator With Voice Command  \n \nDeveloped a 3D Effects Calculator with advanced visual effects, voice recognition, and comprehensive mathematical \ncapabilities.  \n\u2022 Built immersive 3D glassmorphism interface with floating mathematical symbols and particle effects using CSS3 \ntransforms and animations.  \n\u2022 Integrated Web Speech API for natural language voice commands, enabling complete calculations through speech \nwith intelligent pattern recognition.  \n\u2022 Implemented multi -mode calculation system supporting Basic, Scientific, and Programmer modes with advanced \nmathematical functions and number base conversions.  \n\u2022 Created Python Flask backend with SymPy integration for symbolic mathematics, statistical analysis, and complex \nequation solving via RESTful API endpoints.  \n\u2022 Enhanced user experience with persistent calculation history, memory functions, theme switching, and responsive \ndesign optimized for desktop and mobile devices.  \n \nGithub link  - https://github.com/WRMECH/3 -D-CALCULATOR   \n \n \nResume Screening System  \n \nDeveloped a comprehensive Applicant Tracking System (ATS) in Python with automated resume analysis and \ncandidate scoring capabilities.  \n\u2022 Implemented machine learning models for resume parsing, skill extraction, and candidate ranking using natural \nlanguage processing techniques.  \n\u2022 Built automated resume screening workflows with customizable scoring algorithms and comprehensive training \ndataset integration.  \n\u2022 Created data pipeline for processing and analyzing candidate profiles with CSV export functionality for HR \nworkflow integration.  \n \nGithub link  - https://github.com/WRMECH/ATS -SYSTEM   \nSkills   \nProgramming languages : C,  Python, JavaScript .           Web Technologies : HTML, CSS , FRONTEND , React.js, REST APIs  \nSoft Skills : Communication,  Leadership  and Teamwork   Database : MySQL  \nMiscellaneous : Software Development  \nTechnical  Certifications  \n\u2022 Google Analytics Certificate   \nLink - https://drive.google.com/file/d/1Dsn_2NbPMdlvFjMByC4pOMpWgWjQTRyP/view?usp=sharing   \n \n\u2022 Cyber Security Essentials by Cisco Net Academy  \n \nLink - https://drive.google.com/file/d/18Is_EDhtyn93SQK5bMHDyYePbwrS3Aof/view?usp=drivesdk  \n \n\u2022 MySQL basic Certification by Hacker Rank  \n \nLink - https://drive.google.com/file/d/1Fj8KFsoKs8cGYvxPDBYxsEsY19Vlk8NJ/view?usp=drivesdk  \n \n\u2022 MySQL intermediate Certification by Hacker Rank  \n \nLink - https://drive.google.com/file/d/1tQf2odw_8NSaX0I0I7MzqzLP9cQBoVmp/view?usp=drivesdk  \n               \n               \n\u2022 GenAI Powered Data Analytics Job Simulation  By TATA  \n \n               Link - https://drive.google.com/file/d/1cGIHx321jSMoFDJP16vcLP2cetF8BmMY/view?usp=sharing   \n \n \n \n\u2022 \u2060Artificial Intelligence Course By Infosys Springboard  \n \nLink - https://drive.google.com/file/d/18tRJSySLIachHoPjqJrF_kCQIau8jcaJ/view?usp=sharing   \n \n \n \n \nPosition of Responsibility    \nRepresented of robotics commity of school              2019  \n\u2022 Directed the exhibition of the robotics art  \n\u2022 Won the prize of the best project  \nAccomplishments  & Recognition  \n \n\u2022 badge  in basic of  Java in Hacker  cisco  2025  \n\u2022 Participated  in CBSE  National  Science  Exhibition  2019",
+    "timestamp": "2025-08-20T16:14:32.738521",
+    "expires": "2025-08-21T16:14:32.738529"
+  },
+  "last_ats_breakdown": {
+    "value": {
+      "total_score": 87.2,
+      "detailed_scores": {
+        "contact_info": 10,
+        "professional_summary": 4,
+        "work_experience": 25,
+        "education": 10,
+        "skills": 20,
+        "keywords_match": 7.199999999999999,
+        "formatting": 6,
+        "length": 5
+      },
+      "target_field": "Software Engineering",
+      "analysis_data": {
+        "detailed_scores": {
+          "contact_info": 10,
+          "professional_summary": 4,
+          "work_experience": 25,
+          "education": 10,
+          "skills": 20,
+          "keywords_match": 7.199999999999999,
+          "formatting": 6,
+          "length": 5
+        },
+        "word_count": 699,
+        "match_percentage": 48.0,
+        "timestamp": "2025-08-20T16:14:34.797913"
+      }
+    },
+    "timestamp": "2025-08-20T16:14:34.798251",
+    "expires": "2025-08-21T16:14:34.798256"
+  },
+  "last_analysis_results": {
+    "value": {
+      "ats_score": 87.2,
+      "predicted_field": "Software Engineering",
+      "field_recommendations": {
+        "Consultant": 0.08595415174584858,
+        "Data Analyst": 0.2721027129764436,
+        "Data Science": 0.012529444908970077,
+        "Finance": 0.01448028598898353,
+        "Human Resources": 0.009272294042192895,
+        "Marketing": 0.01206777237488475,
+        "Product Management": 0.011181988035635172,
+        "Software Engineering": 0.5824113499270415
+      },
+      "analysis_results": {
+        "match_percentage": 48.0,
+        "requirements_met": [
+          "python",
+          "java",
+          "javascript",
+          "react",
+          "sql",
+          "git",
+          "api",
+          "database",
+          "frontend",
+          "backend",
+          "html",
+          "css"
+        ],
+        "requirements_missing": [
+          "node.js",
+          "docker",
+          "kubernetes",
+          "aws",
+          "full-stack",
+          "agile",
+          "scrum",
+          "testing",
+          "debugging",
+          "mongodb",
+          "postgresql",
+          "redis",
+          "microservices"
+        ],
+        "suggestions": [
+          "Consider adding technical skills: node.js, full-stack, agile, scrum, testing",
+          "Include experience with tools/platforms: docker, kubernetes, aws",
+          "Include specific programming projects with GitHub links",
+          "Mention software development methodologies (Agile, Scrum)",
+          "Add details about system architecture and scalability",
+          "Include code quality practices (testing, code reviews)"
+        ],
+        "skills_analysis": {
+          "python": 1.0,
+          "java": 1.0,
+          "javascript": 1.0,
+          "react": 1.0,
+          "node.js": 0.0,
+          "sql": 1.0,
+          "git": 1.0,
+          "docker": 0.0,
+          "kubernetes": 0.0,
+          "aws": 0.0,
+          "api": 1.0,
+          "database": 1.0,
+          "frontend": 1.0,
+          "backend": 1.0,
+          "full-stack": 0.0,
+          "agile": 0.0,
+          "scrum": 0.0,
+          "testing": 0.0,
+          "debugging": 0.0,
+          "html": 1.0,
+          "css": 1.0,
+          "mongodb": 0.0,
+          "postgresql": 0.0,
+          "redis": 0.0,
+          "microservices": 0.0
+        }
+      },
+      "target_field": "Software Engineering",
+      "user_stats": {
+        "total_analyses": 1,
+        "avg_ats_score": 87.2,
+        "max_ats_score": 87.2,
+        "min_ats_score": 87.2,
+        "most_common_field": "Software Engineering",
+        "field_distribution": {
+          "Software Engineering": 1
+        },
+        "recent_trend": "insufficient_data",
+        "avg_word_count": 699.0
+      },
+      "timestamp": "2025-08-20T16:14:34.888558"
+    },
+    "timestamp": "2025-08-20T16:14:34.889031",
+    "expires": "2025-08-21T16:14:34.889035"
+  }
+}

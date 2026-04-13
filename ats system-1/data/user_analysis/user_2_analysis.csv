@@ -1,0 +1,2 @@
+timestamp,target_field,ats_score,word_count,match_percentage,score_contact_info,score_professional_summary,score_work_experience,score_education,score_skills,score_keywords_match,score_formatting,score_length
+2025-08-20T16:14:34.798895,Software Engineering,87.2,699,48.0,10,4,25,10,20,7.199999999999999,6,5

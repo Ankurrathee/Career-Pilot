@@ -1,0 +1,7 @@
+timestamp,target_field,ats_score,word_count,match_percentage,score_contact_info,score_professional_summary,score_work_experience,score_education,score_skills,score_keywords_match,score_formatting,score_length
+2025-08-26T09:48:32.074588,Software Engineering,87.2,699,48.0,10,4,25,10,20,7.199999999999999,6,5
+2025-08-26T09:49:39.400377,Software Engineering,87.2,699,48.0,10,4,25,10,20,7.199999999999999,6,5
+2025-08-26T12:12:39.663243,Software Engineering,87.2,699,48.0,10,4,25,10,20,7.199999999999999,6,5
+2025-08-26T16:01:48.215436,Software Engineering,87.2,699,48.0,10,4,25,10,20,7.199999999999999,6,5
+2025-08-26T16:10:26.476793,Software Engineering,67.2,348,48.0,10,0,10,10,20,7.199999999999999,5,5
+2025-08-26T16:13:50.532564,Software Engineering,67.2,348,48.0,10,0,10,10,20,7.199999999999999,5,5
